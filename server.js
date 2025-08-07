@@ -8,7 +8,6 @@ const { JsonRpcProvider, Contract, Interface, formatEther, formatUnits } = requi
 const app = express();
 app.use(cors());
 app.use(express.json());
-
 // --- CONFIGURATION & SETUP ---
 const MONGO_URI = "mongodb+srv://sheltondsouza4923:jCT08XXHIYQ5OZQt@cluster0.phklsbp.mongodb.net/Web3";
 const PORT = 5000;
